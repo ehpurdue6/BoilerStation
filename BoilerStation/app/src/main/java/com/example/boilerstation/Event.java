@@ -253,7 +253,7 @@ public class Event {
     }
     boolean setLatitudeAndLongitudeByBuilding(String building) {
         building = building.toUpperCase();
-        if (building.equals("CREC") ||building.equals("COREC") || building.equals("CO-REC")) {
+        if (building.equals("CREC") || building.equals("COREC") || building.equals("CO-REC") || building.equals("AQUA")) {
             latitude = 40.42840501106635;
             longitude = -86.92232341779429;
         } else if (building.equals("WALC") || building.equals("WILMETH")) {
@@ -262,16 +262,187 @@ public class Event {
         } else if (building.equals("LILY")) {
             latitude = 40.42361481998694;
             longitude = -86.91773898340479;
+        } else if (building.equals("LSA")) {
+            latitude = 40.42260568713133;
+            longitude = -86.91762866827514;
+        } else if (building.equals("LSPS")) {
+            latitude = 40.42314998732068;
+            longitude = -86.91881955113881;
+        } else if (building.equals("CRTN")) {
+            latitude = 40.42112626924271;
+            longitude = -86.91921328630295;
+        } else if (building.equals("LOLC")) {
+            latitude = 40.42076202058151;
+            longitude = -86.91868698545652;
+        } else if (building.equals("GRS")) {
+            latitude = 40.42285763759692;
+            longitude = -86.91982570908439;
+        } else if (building.equals("SOIL")) {
+            latitude = 40.42128896634684;
+            longitude = -86.92025312916982;
+        } else if (building.equals("HOCK")) {
+            latitude = 40.42115578317474;
+            longitude = -86.9211535810764;
+        } else if (building.equals("HLAB")) {
+            latitude = 40.42210651994264;
+            longitude = -86.91983763361449;
+        } else if (building.equals("HERL")) {
+            latitude = 40.422935293567114;
+            longitude = -86.92096801210566;
+        } else if (building.equals("MJIS")) {
+            latitude = 40.422190264087064;
+            longitude = -86.92112353397972;
+        } else if (building.equals("DLR")) {
+            latitude = 40.42113332157566;
+            longitude = -86.92246249908224;
+        } else if (building.equals("FLEX")) {
+            latitude = 40.42162699065515;
+            longitude = -86.92362454832484;
+        } else if (building.equals("PVAB")) {
+            latitude = 40.420242535266816;
+            longitude = -86.92402687967002;
+        } else if (building.equals("TERY")) {
+            latitude = 40.42227224330857;
+            longitude = -86.92225125726287;
+        } else if (building.equals("MANN")) {
+            latitude = 40.42302366897894;
+            longitude = -86.92266968187845;
+        } else if (building.equals("MRGN")) {
+            latitude = 40.42383848076564;
+            longitude = -86.92286233038953;
+        } else if (building.equals("BIND")) {
+            latitude = 40.42291089436277;
+            longitude = -86.9234173385561;
+        } else if (building.equals("ADPC")) {
+            latitude = 40.42391799329326;
+            longitude = -86.92363392601067;
+        } else if (building.equals("ADPB")) {
+            latitude = 40.42391971728725;
+            longitude = -86.92467960382635;
+        } else if (building.equals("ADPA")) {
+            latitude = 40.42397893175091;
+            longitude = -86.92520799901261;
+        } else if (building.equals("CONV")) {
+            latitude = 40.423777761272994;
+            longitude = -86.927153708542;
+        } else if (building.equals("CONT")) {
+            latitude = 40.423881510903065;
+            longitude = -86.9281510667514;
+        } else if (building.equals("MRDH")) {
+            latitude = 40.42634000472446;
+            longitude = -86.9232786628543;
+        } else if (building.equals("SMLY")) {
+            latitude = 40.427026047868395;
+            longitude = -86.92317673890975;
+        } else if (building.equals("MRDS")) {
+            latitude = 40.42560495073354;
+            longitude = -86.92333230703566;
+        } else if (building.equals("SHRV")) {
+            latitude = 40.42680145118845;
+            longitude = -86.92505428523306;
+        } else if (building.equals("ERHT")) {
+            latitude = 40.425890806025336;
+            longitude = -86.92500064105171;
+        } else if (building.equals("FSTW")) {
+            latitude = 40.42489103223256;
+            longitude = -86.9253960365866;
+        } else if (building.equals("FSTC")) {
+            latitude = 40.42492988313203;
+            longitude = -86.92454757582618;
+        } else if (building.equals("FSTE")) {
+            latitude = 40.42489103223256;
+            longitude = -86.92378204732051;
+        } else if (building.equals("FWLR")) {
+            latitude = 40.424851264054;
+            longitude = -86.92227406850857;
+        } else if (building.equals("HNLY")) {
+            latitude = 40.42469822039509;
+            longitude = -86.92280132559378;
+        } else if (building.equals("HILL")) {
+            latitude = 40.4267402134633;
+            longitude = -86.92661919891458;
+        } else if (building.equals("SH")) {
+            latitude = 40.42575291398987;
+            longitude = -86.9269204567387;
+        } else if (building.equals("MCUT")) {
+            latitude = 40.425071377492685;
+            longitude = -86.92803816354119;
+        } else if (building.equals("HARR")) {
+            latitude = 40.42503383863709;
+            longitude = -86.9268888189598;
+        } else if (building.equals("JWST")) {
+            latitude = 40.42702048162529;
+            longitude = -86.92964269405786;
+        } else if (building.equals("PHYS")) {
+            latitude = 40.43026390643613;
+            longitude = -86.91331214611523;
+        } else if (building.equals("MSEE")) {
+            latitude = 40.429351125839496;
+            longitude = -86.91264109887827;
+        } else if (building.equals("PUSH")) {
+            latitude = 40.430430274399434;
+            longitude = -86.91606760818247;
+        } else if (building.equals("RHPH")) {
+            latitude = 40.42982758535784;
+            longitude = -86.91591056184254;
+        } else if (building.equals("JNSN")) {
+            latitude = 40.429373431522464;
+            longitude = -86.9155702876002;
+        } else if (building.equals("DSAI")) {
+            latitude = 40.428965522909124;
+            longitude = -86.91483984581775;
+        } else if (building.equals("CHAS")) {
+            latitude = 40.42862074106585;
+            longitude = -86.91558623611138;
+        } else if (building.equals("AR")) {
+            latitude = 40.42806471593485;
+            longitude = -86.9162624529565;
+        } else if (building.equals("ELLT") || building.equals("HOVD")) {
+            latitude = 40.427892322932415;
+            longitude = -86.91497062360322;
+        } else if (building.equals("PSYC")) {
+            latitude = 40.42703925656621;
+            longitude = -86.91497250646637;
+        } else if (building.equals("HAAS")) {
+            latitude = 40.42680247959246;
+            longitude = -86.91634944403418;
+        } else if (building.equals("MATH")) {
+            latitude = 40.426190320612946;
+            longitude = -86.91575011584024;
+        } else if (building.equals("SC")) {
+            latitude = 40.42648196307924;
+            longitude = -86.914392144364;
+        } else if (building.equals("POTR")) {
+            latitude = 40.42752732623491;
+            longitude = -86.91238828053228;
+        } else if (building.equals("KNOY")) {
+            latitude = 40.42771925228734;
+            longitude = -86.91118665088963;
+        } else if (building.equals("BALY")) {
+            latitude = 40.42724147790431;
+            longitude = -86.91003866542941;
+        } else if (building.equals("UC")) {
+            latitude = 40.42613890867002;
+            longitude = -86.91007889857455;
+        } else if (building.equals("GRIS")) {
+            latitude = 40.42635738214362;
+            longitude = -86.91079504839111;
+        } else if (building.equals("LMBS") || building.equals("DUDL")) {
+            latitude = 40.427194516991584;
+            longitude = -86.91165067305829;
         } else if (building.equals("STEW") || building.equals("STEWART")) {
             latitude = 40.42512071043663;
             longitude = -86.91294850430221;
+        } else if (building.equals("HIKS")) {
+            latitude = 40.42455107489276;
+            longitude = -86.9126769383708;
         } else if (building.equals("RAWL") || building.equals("RAWLS")) {
             latitude = 40.42381830997918;
             longitude = -86.91000311741678;
         } else if (building.equals("BHEE")) {
             latitude = 40.42891767675046;
             longitude = -86.91193956012249;
-        } else if (building.equals("PMU")) {
+        } else if (building.equals("PMU") || building.equals("PMUC")) {
             latitude = 40.424903554404445;
             longitude = -86.91051411779884;
         } else if (building.equals("BEERING") || building.equals("Beering") ) { // What is the abbreviation for this?
@@ -331,6 +502,106 @@ public class Event {
         } else if (building.equals("SMTH")) {
             latitude = 40.42350420657468;
             longitude = -86.91682367546412;
+        } else if (building.equals("STDM")) {
+            latitude = 40.434496402778905;
+            longitude = -86.91851520753303;
+        } else if (building.equals("BRES")) {
+            latitude = 40.43416330411546;
+            longitude = -86.91645474434547;
+        } else if (building.equals("MACK")) {
+            latitude = 40.43333297525753;
+            longitude = -86.91613577413402;
+        } else if (building.equals("LAMB")) {
+            latitude = 40.432240421644;
+            longitude = -86.91594439201245;
+        } else if (building.equals("MOLL")) {
+            latitude = 40.43496934456128;
+            longitude = -86.91683112918916;
+        } else if (building.equals("KFPC")) {
+            latitude = 40.4361775282853;
+            longitude = -86.91597877772983;
+        } else if (building.equals("SCHO")) {
+            latitude = 40.43934604242322;
+            longitude = -86.91838471136683;
+        } else if (building.equals("HLTP")) {
+            latitude = 40.43469302892891;
+            longitude = -86.9216235385377;
+        } else if (building.equals("CARY") || building.equals("CQNW") || building.equals("CQNE") || 
+                  building.equals("CQW") || building.equals("CQE") || building.equals("CQS")) {
+            latitude = 40.43208732536646;
+            longitude = -86.91791818782185;
+        } else if (building.equals("OWEN")) {
+            latitude = 40.43226056327858;
+            longitude = -86.92061895792668;
+        } else if (building.equals("TARK")) {
+            latitude = 40.4305397135134;
+            longitude = -86.92072516798312;
+        } else if (building.equals("WILY")) {
+            latitude = 40.42945982894917;
+            longitude = -86.92065689008719;
+        } else if (building.equals("SCPA")) {
+            latitude = 40.43189997619045;
+            longitude = -86.9225648051542;
+        } else if (building.equals("WDCT")) {
+            latitude = 40.42853464587881;
+            longitude = -86.92076341423868;
+        } else if (building.equals("PKRF")) {
+            latitude = 40.42838449806227;
+            longitude = -86.91941302918596;
+        } else if (building.equals("PKRW")) {
+            latitude = 40.427587554023546;
+            longitude = -86.92023995037144;
+        } else if (building.equals("BCC")) {
+            latitude = 40.427460504103834;
+            longitude = -86.91938268345594;
+        } else if (building.equals("KRCH")) {
+            latitude = 40.4275298040898;
+            longitude = -86.92147653893095;
+        } else if (building.equals("TREC")) {
+            latitude = 40.42848319298698;
+            longitude = -86.92428178039367;
+        } else if (building.equals("DMNT")) {
+            latitude = 40.427707153234515;
+            longitude = -86.92400661427493;
+        } else if (building.equals("BIDC")) {
+            latitude = 40.427501596683655;
+            longitude = -86.91880893147177;
+        } else if (building.equals("HAGL")) {
+            latitude = 40.42711467068613;
+            longitude = -86.9188392772033;
+        } else if (building.equals("LEES")) {
+            latitude = 40.42679935303386;
+            longitude = -86.9195311617458;
+        } else if (building.equals("VAWT")) {
+            latitude = 40.42708101355518;
+            longitude = -86.9207368691422;
+        } else if (building.equals("WARN")) {
+            latitude = 40.42645698822575;
+            longitude = -86.92071773092955;
+        } else if (building.equals("WOOD")) {
+            latitude = 40.42632586932707;
+            longitude = -86.92150877705207;
+        } else if (building.equals("SHLY")) {
+            latitude = 40.42610248097924;
+            longitude = -86.9207241103342;
+        } else if (building.equals("HCRS")) {
+            latitude = 40.42596650509975;
+            longitude = -86.91949288532855;
+        } else if (building.equals("DUHM")) {
+            latitude = 40.425497871850176;
+            longitude = -86.92073686915023;
+        } else if (building.equals("SCHM")) {
+            latitude = 40.42582608685946;
+            longitude = -86.91524533005077;
+        } else if (building.equals("STON")) {
+            latitude = 40.42463628373669;
+            longitude = -86.91518791541284;
+        } else if (building.equals("MTHW")) {
+            latitude = 40.42465570925839;
+            longitude = -86.916380863998;
+        } else if (building.equals("MRRT")) {
+            latitude = 40.42448573571451;
+            longitude = -86.9169167339481;
         } else if (building.equals("PE") // Also cant find PE
                 || building.equals("ET") // Also cant find ET
                 || building.equals("IO")) { // Might not be super correct but I can't
